@@ -1,4 +1,4 @@
-# 02/07/2021
+# 02/07/2021 Projektarbejde
 I dag har vi været mødtes på gruppen, og har diskuteret hvilket type projekt vi gerne vil udarbejde. Vi har arbejdet på vores projektforslag, så vi er klar til at snakke om det på tirsdag til vores fremlæggelse. 
 
 Link til projektforslag:
@@ -8,7 +8,7 @@ Det var tydeligt at der var nogle spørgsmål angående hvad forventes af os, i 
 
 Logbog ført af Casper.
 
-# 02/05/2021
+# 02/05/2021 Projektarbejde
 Fredag den 5. Februar fra klokken 9 - 10:30
 
 4 ud af gruppens 6 medlemmer mødtes på Discord, og påbegyndte planlægning af projektet.
