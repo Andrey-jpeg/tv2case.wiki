@@ -6,23 +6,15 @@ I dag har gruppen færdiggjort projektforslaget. Endvidere er Inceptionsdokument
 Logbog ført af Hampus.
 
 # 02/09/2021 Vejledermøde 
-## Vejledermøde opsummering
-Ændret problemstilling
--fint
+## Referat
 
-Faglig motivation 2delt
--fint
+Gruppen har haft ændret problemstillings afsnittet, Lone sagde at det var acceptabelt.
+Vi har forskelig motivation afhængig af vores løsningside, hvilket vi redegører for i afsnittet, dette sagde Lone var fint.
+Vi spurgte ind til, om vores gruppekontrakt var fornuftig, hvilket den var.
 
-Gruppekontrakt
--sikkert fint
+Der blev spurgt ind til omkring de forskellige løsningsideer og om vi burde selektere en nu eller vente med det. Til dette sagde Lone, at vi burde skrive et begrundet forslag for dem hver især.
 
-
-Løsnings ideer, Web app, Chrome plugin
--skriv begrundet forslag, så svarer hun på det.
-
-Gantt diagram - Ændring?
--kun hvis det giver os et overblik, trivielt
--hold det overskueligt
+Endvidere blev Gantt diagram diskuteret, og der blev bestemt, at det var kun fornuftigt at lægge energi i, hvis det gav også mere overblik. Dette burde vi også være nøje med, at holde overskueligt.
 
 
 Ordstyren var Casper A og referenten var Hampus.
