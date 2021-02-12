@@ -3,4 +3,4 @@ Klasse D - Gruppe 17
 
 Links
 * [Logbog](https://github.com/Andrey-jpeg/tv2case/wiki/Logbog)
-* [Projektforslag](https://github.com/Andrey-jpeg/tv2case/blob/main/artifacts/projectProposal.pdf)
+* [Projektforslag](https://www.overleaf.com/read/wrknshqcvsng)
