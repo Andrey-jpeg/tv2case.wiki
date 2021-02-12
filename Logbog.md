@@ -1,4 +1,4 @@
-# 12/02/2021 Projektarbejde
+# 02/12/2021 Projektarbejde
 I dag har gruppen færdiggjort projektforslaget. Endvidere er Inceptionsdokumentet blevet diskuteret og der er blevet udarbejdet en dagsorden til det næste vejledermøde.
 
 [Projektforslaget kan findes her.](https://github.com/Andrey-jpeg/tv2case/blob/main/artifacts/projectProposal.pdf)
