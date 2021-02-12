@@ -1,3 +1,33 @@
+# 12/02/2021 Projektarbejde
+I dag har gruppen færdiggjort projektforslaget. Endvidere er Inceptionsdokumentet blevet diskuteret og der er blevet udarbejdet en dagsorden til det næste vejledermøde.
+
+[Projektforslaget kan findes her.](https://github.com/Andrey-jpeg/tv2case/blob/main/artifacts/projectProposal.pdf)
+
+Logbog ført af Hampus.
+
+# 02/09/2021 Vejledermøde 
+## Vejledermøde opsummering
+Ændret problemstilling
+-fint
+
+Faglig motivation 2delt
+-fint
+
+Gruppekontrakt
+-sikkert fint
+
+
+Løsnings ideer, Web app, Chrome plugin
+-skriv begrundet forslag, så svarer hun på det.
+
+Gantt diagram - Ændring?
+-kun hvis det giver os et overblik, trivielt
+-hold det overskueligt
+
+
+Ordstyren var Casper A og referenten var Hampus.
+
+
 # 02/07/2021 Projektarbejde
 I dag har vi været mødtes på gruppen, og har diskuteret hvilket type projekt vi gerne vil udarbejde. Vi har arbejdet på vores projektforslag, så vi er klar til at snakke om det på tirsdag til vores fremlæggelse. 
 
