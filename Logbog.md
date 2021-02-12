@@ -1,3 +1,19 @@
+# 02/09/2021 Vejledermøde 
+### Dagsorden
+Vi havde ingen dagsorden.
+
+* Hvad er dine forventninger til vejledermøderne i forhold til indeholdet? Altså er der noget, som du forventer, at vi inddrager.
+* Vil du gerne have, at vi inkluderer referatet fra sidste møde, i indkaldelsen til det kommende møde, for at sikre at der ikke forekommer misforståelser, og i tilfældet kan det så rettes.
+
+### Referat
+
+Ikke skrevet endnu
+
+### Roller
+
+#### Ordstyrer	:	?
+#### Referent	:	?
+
 # 02/12/2021 Projektarbejde
 I dag har gruppen færdiggjort projektforslaget. Endvidere er Inceptionsdokumentet blevet diskuteret og der er blevet udarbejdet en dagsorden til det næste vejledermøde.
 
@@ -6,7 +22,10 @@ I dag har gruppen færdiggjort projektforslaget. Endvidere er Inceptionsdokument
 Logbog ført af Hampus.
 
 # 02/09/2021 Vejledermøde 
-## Referat
+### Dagsorden
+Vi havde ingen dagsorden.
+
+### Referat
 
 Gruppen har haft ændret problemstillings afsnittet, Lone sagde at det var acceptabelt.
 Vi har forskelig motivation afhængig af vores løsningside, hvilket vi redegører for i afsnittet, dette sagde Lone var fint.
@@ -16,8 +35,10 @@ Der blev spurgt ind til omkring de forskellige løsningsideer og om vi burde sel
 
 Endvidere blev Gantt diagram diskuteret, og der blev bestemt, at det var kun fornuftigt at lægge energi i, hvis det gav også mere overblik. Dette burde vi også være nøje med, at holde overskueligt.
 
+### Roller
 
-Ordstyren var Casper A og referenten var Hampus.
+#### Ordstyrer	:	Casper A
+#### Referent	:	Hampus
 
 
 # 02/07/2021 Projektarbejde
