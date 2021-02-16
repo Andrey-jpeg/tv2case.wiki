@@ -17,15 +17,15 @@
 # 02/16/2021 Vejledermøde 
 ### Dagsorden
 ## Hvad har vi lavet siden sidst?
-*Færdiggjort og afleveret vores projektforslag. 
-*Dannet overblik over inceptionsdokument. 
+* Færdiggjort og afleveret vores projektforslag. 
+* Dannet overblik over inceptionsdokument. 
 
 ## Hvad vil vi lave til næste møde?
-*Skelet for inceptionsdokumentet. 
-*Udkast af Inceptionsdokument hovedtekst, undtagen konklusion. 
-*Belbin gruppeprofil.  
+* Skelet for inceptionsdokumentet. 
+* Udkast af Inceptionsdokument hovedtekst, undtagen konklusion. 
+* Belbin gruppeprofil.  
 
-##Spørgsmål til i dag
+## Spørgsmål til i dag
 * Hvad er dine forventninger til vejledermøderne i forhold til indeholdet? Altså er der noget, som du forventer, at vi inddrager.
 * Vil du gerne have, at vi inkluderer referatet fra sidste møde, i indkaldelsen til det kommende møde, for at sikre at der ikke forekommer misforståelser, og i tilfældet kan det så rettes.
 * Hampus Belbinprofil? 
