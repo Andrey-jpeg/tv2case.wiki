@@ -16,9 +16,26 @@
 
 # 02/16/2021 Vejledermøde 
 ### Dagsorden
-* Feedback på projektforslag
+## Hvad har vi lavet siden sidst?
+*Færdiggjort og afleveret vores projektforslag. 
+*Dannet overblik over inceptionsdokument. 
+
+## Hvad vil vi lave til næste møde?
+*Skelet for inceptionsdokumentet. 
+*Udkast af Inceptionsdokument hovedtekst, undtagen konklusion. 
+*Belbin gruppeprofil.  
+
+##Spørgsmål til i dag
 * Hvad er dine forventninger til vejledermøderne i forhold til indeholdet? Altså er der noget, som du forventer, at vi inddrager.
 * Vil du gerne have, at vi inkluderer referatet fra sidste møde, i indkaldelsen til det kommende møde, for at sikre at der ikke forekommer misforståelser, og i tilfældet kan det så rettes.
+* Hampus Belbinprofil? 
+*Spørgsmål til inceptions dokumentet: 
+*-Overordnet kravspecifikation 
+*-- Hvordan beskrives de supplerede krav? Er det bare på punktform som efterfølgende omskrives til MOSCOW I prioritering, eller kan vi evt bare prioritere kravene den overordnede kravspecifikation.
+*-Risici
+*--Hvordan identificere vi risici for vores projekt. 
+*-Resurser
+*--Hvor mange timer om ugen? Uddelegering af opgaverne? 
 
 ### Referat
 
