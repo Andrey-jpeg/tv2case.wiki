@@ -31,7 +31,7 @@
 * Hampus Belbinprofil? 
 *Spørgsmål til inceptions dokumentet: 
 * Overordnet kravspecifikation 
-*-- Hvordan beskrives de supplerede krav? Er det bare på punktform som efterfølgende omskrives til MOSCOW I prioritering, eller kan vi evt bare prioritere kravene den overordnede kravspecifikation.
+* * Hvordan beskrives de supplerede krav? Er det bare på punktform som efterfølgende omskrives til MOSCOW I prioritering, eller kan vi evt bare prioritere kravene den overordnede kravspecifikation.
 *- Risici
 *-- Hvordan identificere vi risici for vores projekt. 
 *- Resurser
