@@ -13,7 +13,38 @@
 
 ### Referat
 
-Ikke skrevet endnu
+Starte med at lave en mere almen problemanalyse.
+ 
+Der er rigeligt at starte på i projektet.
+
+Have spørgsmål klar til TV2.
+Feedback på projektforslag:
+Bruge ugen på at skrive det generelle problem i problemanalysen.
+
+Det kunne være nyttigt at have telefonnumre til studere og vejleder.
+
+Vi har fat i det centrale. 
+
+Vi skriver mere end vi har belæg for.
+
+Super fede løsning ideer. Den første løsnings-ide er mere en implementering end en løsningen. Skal tænke mere abstrakt inden for løsninger.
+
+Spørge TV2 om vores løsninger er relevante.
+
+Arbejd videre med løsningerne, med en abstrakt holdning.
+
+Vi skal nærlæse dokumentet og finde ud af de ting vi ikke ved, ellers spørge TV2.
+
+Man har brugt for at vide noget omkring blandt andet producer.
+
+TV2 er experterne, ikke os.
+
+Vi kan have et underafsnit inden under afsnittet værktøjer omkring udviklingsværktøjer og udviklingsmiljø.
+
+Vi skal skrive hvad vi gerne vil have ud af vejlederen.
+
+Vores spørgsmål:
+Udskudt til næste møde.
 
 ### Roller
 
