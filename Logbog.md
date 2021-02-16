@@ -29,13 +29,13 @@
 * Hvad er dine forventninger til vejledermøderne i forhold til indeholdet? Altså er der noget, som du forventer, at vi inddrager.
 * Vil du gerne have, at vi inkluderer referatet fra sidste møde, i indkaldelsen til det kommende møde, for at sikre at der ikke forekommer misforståelser, og i tilfældet kan det så rettes.
 * Hampus Belbinprofil? 
-*Spørgsmål til inceptions dokumentet: 
-* Overordnet kravspecifikation 
-* * Hvordan beskrives de supplerede krav? Er det bare på punktform som efterfølgende omskrives til MOSCOW I prioritering, eller kan vi evt bare prioritere kravene den overordnede kravspecifikation.
-*- Risici
-*-- Hvordan identificere vi risici for vores projekt. 
-*- Resurser
-*-- Hvor mange timer om ugen? Uddelegering af opgaverne? 
+* Spørgsmål til inceptions dokumentet: 
+* * Overordnet kravspecifikation 
+* * * Hvordan beskrives de supplerede krav? Er det bare på punktform som efterfølgende omskrives til MOSCOW I prioritering, eller kan vi evt bare prioritere kravene den overordnede kravspecifikation.
+* * Risici
+* * * Hvordan identificere vi risici for vores projekt. 
+* * Resurser
+* * * Hvor mange timer om ugen? Uddelegering af opgaverne? 
 
 ### Referat
 
