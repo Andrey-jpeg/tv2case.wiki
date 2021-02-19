@@ -16,6 +16,7 @@
 ### Dagsorden 
 * Opsætning af inceptionsdokument
 * Omskrivning af punkter med input fra forrige vejledemøde
+* Belbin gruppeprofil
 
 ### Fremmøde
 Fredag d. 19 februar klokken 10:00
@@ -32,6 +33,7 @@ Vi omskrev diverse punkter i vores projektforslaget, med det input vi modtog fra
 * Opdateret vejlederaftale med kontaktoplysninger samt redegørelse for hvad vi vil have ud af vores vejleder
 * Opdateret gruppekontrakt med regler angående fremmøde og hvad der sker hvis man ikke møder ofte
 
+Eftersom at alle medlemmer ikke var tilstede, havde vi ikke mulighed for at udarbejde en Belbin gruppeprofil.
 
 
 
