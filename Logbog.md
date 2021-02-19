@@ -9,6 +9,7 @@
 
 # 02/23/2021 Vejledermøde
 ### Dagsorden
+ * Spørgsmål
  * Belbin gruppeprofil - skal udarbejdes
 ### Referat
 
