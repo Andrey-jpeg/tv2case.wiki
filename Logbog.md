@@ -13,6 +13,27 @@
 ### Referat
 
 # 02/19/2021 Projektarbejde
+### Dagsorden 
+* Opsætning af inceptionsdokument
+* Omskrivning af punkter med input fra forrige vejledemøde
+
+### Fremmøde
+Fredag d. 19 februar klokken 10:00
+
+5 ud af 6 mødte
+
+Caseper F. Jensen, tekniske problemer med computer.
+
+### Referat
+Vi omskrev diverse punkter i vores projektforslaget, med det input vi modtog fra vejleder. Herunder er en liste over ting som blev udført.
+* Gjort problemstilling mindre generaliseret
+* Ændret første løsningside til at være mere abstrakt
+* Opdateret værktøjsafsnittet med udviklingsværktøj
+* Opdateret vejlederaftale med kontaktoplysninger samt redegørelse for hvad vi vil have ud af vores vejleder
+* Opdateret gruppekontrakt med regler angående fremmøde og hvad der sker hvis man ikke møder ofte
+
+
+
 
 # 02/16/2021 Vejledermøde 
 ### Dagsorden
