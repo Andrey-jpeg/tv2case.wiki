@@ -26,7 +26,7 @@ Fredag d. 19 februar klokken 10:00
 Caseper F. Jensen, tekniske problemer med computer.
 
 ### Referat
-Vi omskrev diverse punkter i vores projektforslaget, med det input vi modtog fra vejleder. Herunder er en liste over ting som blev udført. Endvidere lavede vi inceptions-dokumentet samt dets skelet.
+Vi omskrev diverse punkter i vores projektforslaget, med det input vi modtog fra vejleder. Endvidere lavede vi inceptions-dokumentet samt dets skelet. Herunder er en liste over ting som blev udført. 
 * Gjort problemstilling mindre generaliseret
 * Ændret første løsningside til at være mere abstrakt
 * Opdateret værktøjsafsnittet med udviklingsværktøj
