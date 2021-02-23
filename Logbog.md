@@ -13,6 +13,29 @@
  * Belbin gruppeprofil - skal udarbejdes
 ### Referat
 
+Krav:
+
+Summerville kunne være godt at bruge.
+
+Kravene skal blive beskrevet grundigt, ver krav skal beskrives.
+
+Projekt risici: handler omkring tidsplan og samarbejde
+
+Produkt risici: handler omkring produktet vi laver. 
+
+Virksomhed risici: handler omkring handel og konkurrenter. 
+Vores plan:
+Forventningsafstemning minimere risici i gruppen.
+
+Vi skal identificere det vi ikke ved omkring projektet.
+Spørgsmål svar:
+
+Tag de ting vi identificere ind i en brugsmønster model.
+
+Alle de antagelser vi har, skal vi sige til TV2 og forhåbentlig få svar.
+
+Vi har en aktør, som skal lave de krediteringer. Hvem er de? Skal de have forskellig adgang? Skal de lave det i hånden?
+
 # 02/19/2021 Projektarbejde
 ### Dagsorden 
 * Opsætning af inceptionsdokument
