@@ -7,6 +7,17 @@
 - [02/07/2021 Projektarbejde](#02072021-projektarbejde)
 - [02/05/2021 Projektarbejde](#02052021-projektarbejde)
 
+# 02/26/2021 Projektarbejde
+### Dagsorden 
+* 
+
+### Fremmøde
+Fredag d. 26 februar klokken 12:00
+
+6 ud af 6 mødte
+
+
+
 # 02/23/2021 Vejledermøde
 ### Dagsorden
  * Spørgsmål
