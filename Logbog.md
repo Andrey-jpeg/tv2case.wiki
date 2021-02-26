@@ -10,7 +10,7 @@
 
 # 02/26/2021 Projektarbejde
 ### Dagsorden 
-* 
+Vi har mødtes, og diskuteret de ændringer der er blevet lavet i inceptionsdokumentet, siden sidste gruppemøde. Vi har herefter diskuteret hvilket produkt vi gerne vil lave, og har nu en fælles forståelse for hvad vores produkt skal indebære. Herudover har vi uddelegeret arbejde til næste mini sprint
 
 ### Fremmøde
 Fredag d. 26 februar klokken 12:00
