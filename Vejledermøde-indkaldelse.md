@@ -5,6 +5,7 @@ Vi ønsker at indkalde til vejlemøde d.13/04-2021 kl. 12:30
 *  Vi har ændret udtryk til dansk
 *  Vi har tilføjet 2 ekstra detaljerede brugsmønstre
 *  Vi har markeret med farve hvilke brugsmønstre i MoSCoW vi vil arbejde med
+*  Vi har tilføjet klasser til vores sekvensdiagrammer 
 
 ## Hvad vil vi lave til næste møde?
 *  Færdige med sekvensdiagrammerne
