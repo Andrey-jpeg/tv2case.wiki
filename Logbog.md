@@ -1,4 +1,5 @@
 # Indholdsfortegnelse
+- [04/09/2021 Projektarbejde](#04092021-projektarbejde)
 - [02/26/2021 Projektarbejde](#02262021-projektarbejde)
 - [02/23/2021 Vejledermøde](#02232021-vejledermøde)
 - [02/19/2021 Projektarbejde](#02192021-projektarbejde)
@@ -7,6 +8,19 @@
 - [02/09/2021 Vejledermøde](#02092021-vejledermøde)
 - [02/07/2021 Projektarbejde](#02072021-projektarbejde)
 - [02/05/2021 Projektarbejde](#02052021-projektarbejde)
+
+# 04/09/2021 Projektarbejde
+### Dagsorden 
+Vi havde en gennemgang af vores forrige arbejde på analyse modellen, omhandlede mest de detaljerede brugsmønstre. Hernæst diskuterede vi de forskellige aspekter af analysemodellen og vores tidligere arbejde, med vejleder's feedback i tankerne, samt hvad det er vi ønsker at gøre fremover. Vi besluttede at arbejde imod at få færdiggjort analysen og arbejde os i mod at få startet på det arkitektoniske design.
+
+#### Note til evaluering
+Efter vores arbejde på de forskellige brugsmønstre opdaterede vi atter flere spørgsmål som vi ønskede at stille til TV2 ved at detaljerede dem og reflektere på dem med vores nye viden. Der er ikke mulighed for at stille klientent flere spørgsmål, derfor bør vi i et andet projekt sikre os at have detaljeret alle de nødvendige brugsmønstrer inden en lignende situation vil opstå i tilfælde af at der også er en deadline.
+
+### Fremmøde
+Fredag d. 9 april klokken 13:00
+
+5 ud af 6 mødte
+
 
 # 02/26/2021 Projektarbejde
 ### Dagsorden 
