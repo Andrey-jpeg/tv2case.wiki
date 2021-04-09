@@ -1,23 +1,24 @@
 # Indkaldelse 13/04/2021
 Vi ønsker at indkalde til vejlemøde d.13/04-2021 kl. 12:30
 ### Dagsorden
-## Hvad har vi lavet siden sidst?
+## Hvad har vi lavet siden sidst? (casper a)
 *  Vi har ændret udtryk til dansk
 *  Vi har tilføjet 2 ekstra detaljerede brugsmønstre
 *  Vi har markeret med farve hvilke brugsmønstre i MoSCoW vi vil arbejde med
 *  Vi har tilføjet klasser til vores sekvensdiagrammer 
 
-## Hvad vil vi lave til næste møde?
+## Hvad vil vi lave til næste møde? (casper a)
 *  Færdige med sekvensdiagrammerne
 *  Færdige med analyse / forretningsmodellen
 *  igangsat arkitekturdesign & design fasen
 
 ## Spørgsmål til i dag
-*  Hvad er forretningsmodellen?
-*  Skal de 2 ekstra detaljerede brugsmønstre tilføjes til navneordsanalyse ( og vi skal have hjælp til at identificere hvilke sekvensdiagrammer vi skal lave ) 
-*  Vi vil gerne vide noget mere om den der associansklasse UML ( der er uenighed omkring dens relevans )
-*  Software arkitektur kravet fra casen ønskes udpenslet. 
-*  ProduktionsSelskabs Klasse i domæne laget eller som del af autentifikations pakke?
+*  Hvad er forretningsmodellen? (hampus)
+*  Skal de 2 ekstra detaljerede brugsmønstre tilføjes til navneordsanalyse ( og vi skal have hjælp til at identificere hvilke sekvensdiagrammer vi skal lave ) (casper a) 
+*  Vi vil gerne vide noget mere om den der associansklasse UML ( der er uenighed omkring dens relevans ) (Nikolas)
+*  Software arkitektur kravet fra casen ønskes udpenslet. (hampus) 
+* *  "The prototype must have a software architecture that separates clearly between user interface, system interface, business logic and database logic, The prototype must include a graphical user interface for part of the system."
+*  ProduktionsSelskabs Klasse i domæne laget eller som del af autentifikations pakke? (Mikkel)
 
 # Indkaldelse 09/03/2021
 Vi ønsker at indkalde til vejlemøde d.09/03-2021 kl. 12:30
