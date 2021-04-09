@@ -1,3 +1,22 @@
+# Indkaldelse 13/04/2021
+Vi ønsker at indkalde til vejlemøde d.13/04-2021 kl. 12:30
+### Dagsorden
+## Hvad har vi lavet siden sidst?
+*  Vi har ændret udtryk til dansk
+*  Vi har tilføjet 2 ekstra detaljerede brugsmønstre
+*  Vi har markeret med farve hvilke brugsmønstre i MoSCoW vi vil arbejde med
+
+## Hvad vil vi lave til næste møde?
+*  Færdige med sekvensdiagrammerne
+*  Færdige med analyse / forretningsmodellen
+*  igangsat arkitekturdesign & design fasen
+
+## Spørgsmål til i dag
+*  Hvad er forretningsmodellen?
+*  Skal de 2 ekstra detaljerede brugsmønstre tilføjes til navneordsanalyse ( og vi skal have hjælp til at identificere hvilke sekvensdiagrammer vi skal lave ) 
+*  Vi vil gerne vide noget mere om den der associansklasse UML ( der er uenighed omkring dens relevans )
+*  Software arkitektur kravet fra casen ønskes udpenslet. 
+
 # Indkaldelse 09/03/2021
 Vi ønsker at indkalde til vejlemøde d.09/03-2021 kl. 12:30
 ### Dagsorden
