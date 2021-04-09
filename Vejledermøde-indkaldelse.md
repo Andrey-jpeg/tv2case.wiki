@@ -16,6 +16,7 @@ Vi ønsker at indkalde til vejlemøde d.13/04-2021 kl. 12:30
 *  Skal de 2 ekstra detaljerede brugsmønstre tilføjes til navneordsanalyse ( og vi skal have hjælp til at identificere hvilke sekvensdiagrammer vi skal lave ) 
 *  Vi vil gerne vide noget mere om den der associansklasse UML ( der er uenighed omkring dens relevans )
 *  Software arkitektur kravet fra casen ønskes udpenslet. 
+*  ProduktionsSelskabs Klasse i domæne laget eller som del af autentifikations pakke?
 
 # Indkaldelse 09/03/2021
 Vi ønsker at indkalde til vejlemøde d.09/03-2021 kl. 12:30
