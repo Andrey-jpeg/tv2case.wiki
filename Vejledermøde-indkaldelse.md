@@ -1,3 +1,20 @@
+# Indkaldelse 20/04/2021
+Vi ønsker at indkalde til vejlemøde d.20/04-2021 kl. 12:30
+### Dagsorden
+## Hvad har vi lavet siden sidst? 
+*  (analyse) Vi har ændret i vores klassediagram igen, igen, igen. og vi vil gerne have noget feedback :)
+*  (Analyse) Sekvensdiagrammer
+*  (Forhåbentlig har vi et design udkast færdigt.)
+
+## Hvad vil vi lave til næste møde?
+*  Færdig kode for 1. iteration
+*  Afleveret udkast af rapport for 1. iteration
+
+## Spørgsmål til i dag
+*  Feedback på vores nuværende version af analyse klassediagrammet.
+*  Feedback på vores nye sekvensdiagrammer
+*  (hvis vi har nået det, feedback på design fase) 
+
 # Indkaldelse 13/04/2021
 Vi ønsker at indkalde til vejlemøde d.13/04-2021 kl. 12:30
 ### Dagsorden
