@@ -14,6 +14,7 @@ Vi ønsker at indkalde til vejlemøde d.20/04-2021 kl. 12:30
 *  Feedback på vores nuværende version af analyse klassediagrammet.
 *  Feedback på vores nye sekvensdiagrammer
 *  (hvis vi har nået det, feedback på design fase) 
+*  giver det mening at have lister på analyse klasse diagrammet
 
 # Indkaldelse 13/04/2021
 Vi ønsker at indkalde til vejlemøde d.13/04-2021 kl. 12:30
