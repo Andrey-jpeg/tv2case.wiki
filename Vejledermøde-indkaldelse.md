@@ -1,20 +1,21 @@
 # Indkaldelse 04/05/2021
 Vi ønsker at indkalde til vejlemøde d.04/05-2021 kl. 12:30
-### Dagsorden
+### Dagsorden (Hampus)
 ## Hvad har vi lavet siden sidst? 
 *  Vi har tilføjet et ekstra detaljeret brugsmønster for Forbrugersystemet.
 *  Vi har skrevet analyse afsnit for 2. iteration.
 
-## Hvad vil vi lave til næste møde?
+## Hvad vil vi lave til næste møde? (Hampus)
 *  Design, databasedesign, arkitekturdesign.
 
 ## Spørgsmål til i dag
-*  Feedback på vores analyse i 2. iteration.
-    * giver opstillingen mening, eller?
-*  Hvordan får vi tilføjet forbrugersystemet i rapporten?
+*  Feedback på vores analyse i 2. iteration. (Casper A)
+    * giver opstillingen mening, eller? 
+*  Hvordan får vi tilføjet forbrugersystemet i rapporten? (Nicolas) 
     * Eks, skal det være et underpunkt i design (2. iteration)?
-    * Hvor high fidelity skal forbrugersystemet være? Skal det bare være et proof of concept (Vise et eks. på funktionaliteten) Eller skal det ligne 1:1 en klon af eks. TV-tid eller TV2 Play, med vores implementeringskoncept?
-*  Feedback på 1. iteration?
+    * Hvor high fidelity skal forbrugersystemet være? Skal det bare være et proof of concept (Vise et eks. på funktionaliteten) Eller skal det ligne 1:1 en klon af eks. TV-tid eller TV2 Play, med vores implementeringskoncept? 
+*  Hibernate? (Hampus)
+*  Feedback på 1. iteration? (Mikkel)
 
 # Indkaldelse 20/04/2021
 Vi ønsker at indkalde til vejlemøde d.20/04-2021 kl. 12:30
