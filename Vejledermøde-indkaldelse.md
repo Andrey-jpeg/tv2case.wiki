@@ -13,6 +13,7 @@ Vi ønsker at indkalde til vejlemøde d.04/05-2021 kl. 12:30
     * giver opstillingen mening, eller?
 *  Hvordan får vi tilføjet forbrugersystemet i rapporten?
     * Eks, skal det være et underpunkt i design (2. iteration)?
+    * Hvor high fidelity skal forbrugersystemet være? Skal det bare være et proof of concept (Vise et eks. på funktionaliteten) Eller skal det ligne 1:1 en klon af eks. TV-tid eller TV2 Play, med vores implementeringskoncept?
 *  Feedback på 1. iteration?
 
 # Indkaldelse 20/04/2021
