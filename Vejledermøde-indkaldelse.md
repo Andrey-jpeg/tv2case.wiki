@@ -11,6 +11,9 @@ Vi ønsker at indkalde til vejlemøde d.04/05-2021 kl. 12:30
 ## Spørgsmål til i dag
 *  Feedback på vores analyse i 2. iteration.
     * giver opstillingen mening, eller?
+*  Hvordan får vi tilføjet forbrugersystemet i rapporten?
+    * Eks, skal det være et underpunkt i design (2. iteration)?
+*  Feedback på 1. iteration?
 
 # Indkaldelse 20/04/2021
 Vi ønsker at indkalde til vejlemøde d.20/04-2021 kl. 12:30
